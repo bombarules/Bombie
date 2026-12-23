@@ -32,8 +32,8 @@ Upload a new `index.html` to the same repository (it replaces the old one). Chan
 ### Reflections (the RTX-on look, not literal path tracing)
 True ray-traced path tracing is not available in a Three.js web game, so reflections use what Three.js can do: the garage floor and park lake keep the game's true planar mirror reflection; city roads are low-roughness glossy surfaces lit by a sky environment map; four reflective puddles sit on the asphalt outside the garage; car paint and gunmetal are glossy materials lit by the same sky environment map, so paint and metal pick up the sky. Puddles reflect the sky via the environment map, not the scene.
 
-### Sounds (`sounds/`) — cut from Danny's own recordings
-The gun sounds are real recorded gunshots cut from Danny's two voice-note recordings (`Voice_261028_161724_51_ub91.m4a`, `Voice_261028_161925_52_djy9.m4a`), not from any sound library and not from the earlier video:
+### Sounds (`sounds/`) — cut from Bomba's own recordings
+The gun sounds are real recorded gunshots cut from Bomba's two voice-note recordings (`Voice_261028_161724_51_ub91.m4a`, `Voice_261028_161925_52_djy9.m4a`), not from any sound library and not from the earlier video:
 - `rifle.mp3` (1.59 s): voice note 2, 2.81–4.40 s — rifle crack with echo tail.
 - `shotgun.mp3` (1.85 s): voice note 2, 17.25–19.10 s — loudest, bassiest shot, used as-is.
 - `magnum.mp3` (0.89 s): voice note 2, 33.71–34.60 s — short dry pistol crack.

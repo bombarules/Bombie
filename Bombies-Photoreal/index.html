@@ -1368,7 +1368,7 @@ function groan(vol){const d=0.7+Math.random()*0.6;if(!AC||vol<0.01)return d;cons
   const f=AC.createBiquadFilter();f.type='bandpass';f.Q.value=3;f.frequency.setValueAtTime(500+Math.random()*300,t);f.frequency.linearRampToValueAtTime(350,t+d);
   const g=AC.createGain();g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(0.22*vol,t+0.15);g.gain.exponentialRampToValueAtTime(0.001,t+d);
   o.connect(f);f.connect(g);g.connect(SFXB);o.start(t);lfo.start(t);o.stop(t+d+0.05);lfo.stop(t+d+0.05);return d;}
-/* Real gun sounds cut from Danny's own screen-recording video (sounds/*.mp3):
+/* Real gun sounds cut from Bomba's own screen-recording video (sounds/*.mp3):
    preloaded once audio starts; if a file fails to load, the procedural sound plays. */
 const _sampleCache={};
 function playSample(name,vol){if(!AC)return false;const c=_sampleCache[name];if(!c||!c.buf)return false;const src=AC.createBufferSource();src.buffer=c.buf;const g=AC.createGain();g.gain.value=(vol===undefined?0.9:vol);src.connect(g);g.connect(SFXB);try{src.start();}catch(e){return false;}return true;}
